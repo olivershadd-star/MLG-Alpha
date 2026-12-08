@@ -219,3 +219,9 @@ Merci aux collections libres qui ont nourri la bibliothèque :
 Le détail est dans [`Library/README.md`](Library/README.md).
 
 MLG Alpha est libre et gratuit, comme la musique qu'on fait avec.
+
+## Attribution / Paternité
+
+**Aniki Shad / ANKS Labs — MLG-Alpha.** Si vous réutilisez les contributions originales d'ANKS Labs lorsque la licence le permet, merci de citer leur auteur et [le projet source](https://github.com/olivershadd-star/MLG-Alpha). Respectez les licences et crédits des tiers. Cette mention ne change pas la licence du dépôt.
+
+If you reuse original ANKS Labs contributions where permitted, please credit **Aniki Shad / ANKS Labs** and link to the original project. Preserve third-party notices and applicable licences. This notice does not grant additional rights or change the project's licence.
